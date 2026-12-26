@@ -167,7 +167,7 @@ function build_top() {
   html = html + '</nav><button class="button" id="theme_button" type="button"></button></div>';
   get("top").innerHTML = html;
 
-  get("bottom").innerHTML = "<div><span>© 2026 Shashank Satish · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span>" + other_site + "</div>";
+  get("bottom").innerHTML = "<div><span>© 2026 Shashank Satish · Code: <a rel=\"license\" href=\"https://github.com/shanks0815-git/hybrid-nanowire-qubit/blob/main/LICENSE\">MIT</a> · Text and figures: <a rel=\"license\" href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a></span>" + other_site + "</div>";
   const message = document.createElement("div");
   message.id = "message";
   message.setAttribute("role", "status");
